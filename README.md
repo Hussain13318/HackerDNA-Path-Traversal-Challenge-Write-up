@@ -53,4 +53,4 @@ The Path Traversal vulnerability was successfully identified and demonstrated. B
 
 ## 6. Conclusion
 
-This lab demonstrated how improper file path validation can expose sensitive server files. It highlighted the importance of validating user input, restricting file access to approved directories, and keeping web server software updated.
+This lab demonstrated how improper file path validation can expose sensitive server files. It highlighted the importance of validating user input, restricting file access to approved directories, and keeping web server software updated. Note that the writeup is only for educational purposes along with other writeups on the prfile.
